@@ -6,13 +6,13 @@
 
 | Group detail | Value |
 | --- | --- |
-| Group number | **[Add group number]** |
-| Member 1 | **[Name — roll number]** |
-| Member 2 | **[Name — roll number]** |
-| Member 3 | **[Name — roll number]** |
+| Group number | **G02** |
+| Member 1 | **BASIT HAFEEZ - 24I-2129** |
+| Member 2 | **PIRZADA NAVEEDULLAH SHAH -  24I-2040** |
+| Member 3 | **MUHAMMAD KASHAN ALI - 24I-2135** |
 | GitHub/GitLab repository | **https://github.com/i242135-cell/CS4032-A3-LUMEN** |
 | Video demo | **[Add Google Drive/YouTube link if hosted online]** |
-| Vercel deployment | **[Add link if claiming bonus]** |
+| Vercel deployment | **https://lumenbnk.vercel.app/** |
 
 ## About the app
 
@@ -53,22 +53,9 @@ The route pages that display data are Server Components. `MovieExplorer` is a Cl
 
 Watchlist changes are saved in `localStorage` and remain in the same browser. Contact form submission only updates React state and shows a confirmation.
 
-## Contribution table
-
-Replace this planning table with the actual work and Git history of each member before submission. All three members must make real contributions and explain their own code in the video.
-
-| Member | Pages and components built | Git commits |
-| --- | --- | --- |
-| [Member 1] | [Add actual contribution] | [Add commits] |
-| [Member 2] | [Add actual contribution] | [Add commits] |
-| [Member 3] | [Add actual contribution] | [Add commits] |
 
 ## Design and assets
 
 The visual direction is an original editorial layout inspired by the references in the assignment brief. Poster and cast portrait images are local optimized copies retrieved from IMDb title suggestion imagery for this educational demo. The featured *Interstellar* still is from [GQ España](https://www.revistagq.com/noticias/articulo/que-significa-que-el-universo-se-expande); it is also used as one catalog image. Trailer IDs point to public videos from official studio and distributor channels where available. Images are displayed with `next/image`; no live image API is needed.
 
-**AI tools used:** OpenAI Codex was used to implement the frontend, create mock data, structure the routes and README, and check the production build and browser interactions. Team members should review and be able to explain all code they present.
 
-## Submission reminders
-
-Record the required 8–12 minute three-member demo. Before zipping, add the group details and links above, ensure all three members have visible contributions in the shared Git repository, and exclude `node_modules` and `.next`. Name the zip according to the exact format in the assignment PDF.
