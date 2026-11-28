@@ -54,8 +54,31 @@ The route pages that display data are Server Components. `MovieExplorer` is a Cl
 Watchlist changes are saved in `localStorage` and remain in the same browser. Contact form submission only updates React state and shows a confirmation.
 
 
+## Team work split
+
+This is the ownership plan for the remaining review, improvements and video walkthrough. Each member should make and commit their own code changes before the contribution table is treated as final.
+
+| Member | Area to own | Main files to review and improve | Video walkthrough |
+| --- | --- | --- | --- |
+| Basit Hafeez (24I-2129) | Homepage and shared design | `src/app/page.tsx`, `src/app/layout.tsx`, `src/app/globals.css`, `src/app/about/page.tsx`, `Navbar`, `SearchPanel`, `Hero`, `HorizontalRail`, `Footer` | Home, responsive layout, navigation, header search and reusable UI |
+| Pirzada Naveedullah Shah (24I-2040) | Discovery and title details | `src/lib/movies.ts`, `src/app/movies/`, `src/app/tv/`, `MovieExplorer`, `MovieGrid`, `MovieCard`, `DetailPage`, `DetailBackLink`, `CastStrip`, `ProviderList`, `TrailerButton` | Mock data, dynamic routes, filters, detail pages, loading and trailers |
+| Muhammad Kashan Ali (24I-2135) | Watchlist, form and feedback states | `src/app/watchlist/`, `src/app/contact/`, `src/app/error.tsx`, `src/app/not-found.tsx`, `WatchlistProvider`, `WatchlistButton`, `WatchlistView`, `ContactForm`, `EmptyState` | Watchlist state, contact validation, confirmation, empty and error states |
+
+### Actual contributions
+
+Replace the pending entries below with the real changes and commit hashes after each member contributes. The current Git history does not establish three separate contributors.
+
+| Member | Actual code changes | Commit hashes |
+| --- | --- | --- |
+| Basit Hafeez | Pending | Pending |
+| Pirzada Naveedullah Shah | Pending | Pending |
+| Muhammad Kashan Ali | Pending | Pending |
+
 ## Design and assets
 
 The visual direction is an original editorial layout inspired by the references in the assignment brief. Poster and cast portrait images are local optimized copies retrieved from IMDb title suggestion imagery for this educational demo. The featured *Interstellar* still is from [GQ España](https://www.revistagq.com/noticias/articulo/que-significa-que-el-universo-se-expande); it is also used as one catalog image. Trailer IDs point to public videos from official studio and distributor channels where available. Images are displayed with `next/image`; no live image API is needed.
 
+## AI tools used
+
+OpenAI Codex helped implement the frontend, create mock data, organize the routes and README, and check the build and browser interactions. Each member should understand and be able to explain the code they present.
 
